@@ -1,1 +1,2 @@
 ITS XCOM BUT ITS 2D AND GAY AND THERE ARE WITCHES THAT DO BACKFLIPS AGHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+![Pic](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj6udiau8bkAhWls1kKHYqXArgQjRx6BAgBEAQ&url=https%3A%2F%2Fyurireviews.com%2F2018%2F05%2F06%2Fanime-review-little-witch-academia-tv%2F&psig=AOvVaw2scn-L9q0L3Tp228rIRrlk&ust=1568212023528015)
