@@ -1,0 +1,7 @@
+* I/O Export Import Functions [1.5 Weeks]
+* Pathfinding [3 Weeks]
+* Level Stitching and Procgen [2 Weeks]
+* Enemy AI [2 Weeks]
+* Combat and Player UX [2 Weeks]
+* Art and Visual FX [2 Weeks]
+* Balancing and Demo [1 Week]
